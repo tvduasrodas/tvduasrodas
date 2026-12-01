@@ -1,12 +1,12 @@
 {
   "property": "sc-domain:tvduasrodas.com",
-  "generated_at": "2026-11-29T19:14:56.495836+00:00",
+  "generated_at": "2026-12-01T00:05:07.742153+00:00",
   "scope": "Matérias no Google News sitemap das últimas 48 horas e eventos em andamento ou futuros priorizados por data",
   "sitemaps": [
     {
       "url": "https://tvduasrodas.com/event-sitemap.xml",
-      "last_submitted": "2026-11-29T19:13:52.955Z",
-      "last_downloaded": "2026-11-29T19:13:55.990Z",
+      "last_submitted": "2026-12-01T00:04:16.592Z",
+      "last_downloaded": "2026-12-01T00:04:17.300Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -27,8 +27,8 @@
     },
     {
       "url": "https://tvduasrodas.com/news-sitemap.xml",
-      "last_submitted": "2026-11-29T19:13:52.880Z",
-      "last_downloaded": "2026-11-29T19:13:53.421Z",
+      "last_submitted": "2026-12-01T00:04:16.519Z",
+      "last_downloaded": "2026-12-01T00:04:19.822Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -44,8 +44,8 @@
     },
     {
       "url": "https://tvduasrodas.com/sitemap.xml",
-      "last_submitted": "2026-11-29T19:13:52.800Z",
-      "last_downloaded": "2026-11-29T19:13:54.086Z",
+      "last_submitted": "2026-12-01T00:04:16.441Z",
+      "last_downloaded": "2026-12-01T00:04:18.132Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -71,10 +71,10 @@
     }
   ],
   "summary": {
-    "inspected": 10,
-    "indexed": 8,
+    "inspected": 8,
+    "indexed": 7,
     "not_indexed": 0,
-    "processing_or_unknown": 2
+    "processing_or_unknown": 1
   },
   "urls": [
     {
@@ -87,159 +87,124 @@
       "last_crawl_time": "2026-08-02T21:05:25Z",
       "google_canonical": "https://tvduasrodas.com/competicoes/campeonato-amapaense-de-ciclismo-2026-macapa-ap-2026-08-01/",
       "user_canonical": "https://tvduasrodas.com/competicoes/campeonato-amapaense-de-ciclismo-2026-macapa-ap-2026-08-01/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
+      "sitemaps": [],
       "referring_urls": [],
-      "inspected_at": "2026-11-29T19:13:59.408697+00:00"
+      "inspected_at": "2026-12-01T00:04:23.098645+00:00"
     },
     {
-      "url": "https://tvduasrodas.com/eventos/motorcycle-live-2026/",
+      "url": "https://tvduasrodas.com/eventos/salvador-moto-salvador-ba-2026-12-03/",
       "verdict": "PASS",
       "coverage_state": "Enviada e indexada",
       "indexing_state": "INDEXING_ALLOWED",
       "page_fetch_state": "SUCCESSFUL",
       "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-08-04T21:11:00Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/motorcycle-live-2026/",
-      "user_canonical": "https://tvduasrodas.com/eventos/motorcycle-live-2026/",
+      "last_crawl_time": "2026-08-22T22:34:58Z",
+      "google_canonical": "https://tvduasrodas.com/eventos/salvador-moto-salvador-ba-2026-12-03/",
+      "user_canonical": "https://tvduasrodas.com/eventos/salvador-moto-salvador-ba-2026-12-03/",
+      "sitemaps": [
+        "https://tvduasrodas.com/event-sitemap.xml",
+        "https://tvduasrodas.com/sitemap.xml"
+      ],
+      "referring_urls": [],
+      "inspected_at": "2026-12-01T00:04:29.446113+00:00"
+    },
+    {
+      "url": "https://tvduasrodas.com/eventos/taca-brasil-de-bmx-racing-2026-12-03/",
+      "verdict": "PASS",
+      "coverage_state": "Enviada e indexada",
+      "indexing_state": "INDEXING_ALLOWED",
+      "page_fetch_state": "SUCCESSFUL",
+      "robots_txt_state": "ALLOWED",
+      "last_crawl_time": "2026-09-14T23:00:41Z",
+      "google_canonical": "https://tvduasrodas.com/eventos/taca-brasil-de-bmx-racing-2026-12-03/",
+      "user_canonical": "https://tvduasrodas.com/eventos/taca-brasil-de-bmx-racing-2026-12-03/",
+      "sitemaps": [],
+      "referring_urls": [],
+      "inspected_at": "2026-12-01T00:04:35.813443+00:00"
+    },
+    {
+      "url": "https://tvduasrodas.com/eventos/asas-ao-vento-mc-braganca-paulista-sp-2026-12-04/",
+      "verdict": "PASS",
+      "coverage_state": "Enviada e indexada",
+      "indexing_state": "INDEXING_ALLOWED",
+      "page_fetch_state": "SUCCESSFUL",
+      "robots_txt_state": "ALLOWED",
+      "last_crawl_time": "2026-11-22T11:13:43Z",
+      "google_canonical": "https://tvduasrodas.com/eventos/asas-ao-vento-mc-braganca-paulista-sp-2026-12-04/",
+      "user_canonical": "https://tvduasrodas.com/eventos/asas-ao-vento-mc-braganca-paulista-sp-2026-12-04/",
+      "sitemaps": [],
+      "referring_urls": [],
+      "inspected_at": "2026-12-01T00:04:42.154276+00:00"
+    },
+    {
+      "url": "https://tvduasrodas.com/eventos/motofest-divino-mg-2026-12-04/",
+      "verdict": "PASS",
+      "coverage_state": "Enviada e indexada",
+      "indexing_state": "INDEXING_ALLOWED",
+      "page_fetch_state": "SUCCESSFUL",
+      "robots_txt_state": "ALLOWED",
+      "last_crawl_time": "2026-10-02T12:42:09Z",
+      "google_canonical": "https://tvduasrodas.com/eventos/motofest-divino-mg-2026-12-04/",
+      "user_canonical": "https://tvduasrodas.com/eventos/motofest-divino-mg-2026-12-04/",
+      "sitemaps": [
+        "https://tvduasrodas.com/event-sitemap.xml",
+        "https://tvduasrodas.com/sitemap.xml"
+      ],
+      "referring_urls": [],
+      "inspected_at": "2026-12-01T00:04:48.501724+00:00"
+    },
+    {
+      "url": "https://tvduasrodas.com/eventos/12-up-hill-serra-da-chocadeira-2026-12-05/",
+      "verdict": "PASS",
+      "coverage_state": "Enviada e indexada",
+      "indexing_state": "INDEXING_ALLOWED",
+      "page_fetch_state": "SUCCESSFUL",
+      "robots_txt_state": "ALLOWED",
+      "last_crawl_time": "2026-07-26T18:22:14Z",
+      "google_canonical": "https://tvduasrodas.com/eventos/12-up-hill-serra-da-chocadeira-2026-12-05/",
+      "user_canonical": "https://tvduasrodas.com/eventos/12-up-hill-serra-da-chocadeira-2026-12-05/",
+      "sitemaps": [
+        "https://tvduasrodas.com/event-sitemap.xml",
+        "https://tvduasrodas.com/sitemap.xml"
+      ],
+      "referring_urls": [],
+      "inspected_at": "2026-12-01T00:04:54.827597+00:00"
+    },
+    {
+      "url": "https://tvduasrodas.com/eventos/copa-brasil-de-paraciclismo-de-estrada-2026-12-05/",
+      "verdict": "PASS",
+      "coverage_state": "Enviada e indexada",
+      "indexing_state": "INDEXING_ALLOWED",
+      "page_fetch_state": "SUCCESSFUL",
+      "robots_txt_state": "ALLOWED",
+      "last_crawl_time": "2026-09-30T01:29:09Z",
+      "google_canonical": "https://tvduasrodas.com/eventos/copa-brasil-de-paraciclismo-de-estrada-2026-12-05/",
+      "user_canonical": "https://tvduasrodas.com/eventos/copa-brasil-de-paraciclismo-de-estrada-2026-12-05/",
+      "sitemaps": [
+        "https://tvduasrodas.com/event-sitemap.xml",
+        "https://tvduasrodas.com/sitemap.xml"
+      ],
+      "referring_urls": [],
+      "inspected_at": "2026-12-01T00:05:01.156357+00:00"
+    },
+    {
+      "url": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
+      "verdict": "PASS",
+      "coverage_state": "Enviada e indexada",
+      "indexing_state": "INDEXING_ALLOWED",
+      "page_fetch_state": "SUCCESSFUL",
+      "robots_txt_state": "ALLOWED",
+      "last_crawl_time": "2026-08-04T15:58:28Z",
+      "google_canonical": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
+      "user_canonical": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
       "sitemaps": [
         "https://tvduasrodas.com/event-sitemap.xml",
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [
-        "https://tvduasrodas.com/evento?slug=motorcycle-live-2026"
+        "https://tvduasrodas.com/evento?slug=copa-pedal-de-bmx-racing-2026-12-13"
       ],
-      "inspected_at": "2026-11-29T19:14:05.735528+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/motofest-uirauna-pb-2026-11-27/",
-      "verdict": "PASS",
-      "coverage_state": "Enviada e indexada",
-      "indexing_state": "INDEXING_ALLOWED",
-      "page_fetch_state": "SUCCESSFUL",
-      "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-09-22T00:29:05Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/motofest-uirauna-pb-2026-11-27/",
-      "user_canonical": "https://tvduasrodas.com/eventos/motofest-uirauna-pb-2026-11-27/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
-      "referring_urls": [],
-      "inspected_at": "2026-11-29T19:14:12.055940+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/motorock-pesqueira-pe-2026-11-27/",
-      "verdict": "PASS",
-      "coverage_state": "Enviada e indexada",
-      "indexing_state": "INDEXING_ALLOWED",
-      "page_fetch_state": "SUCCESSFUL",
-      "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-10-16T00:48:42Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/motorock-pesqueira-pe-2026-11-27/",
-      "user_canonical": "https://tvduasrodas.com/eventos/motorock-pesqueira-pe-2026-11-27/",
-      "sitemaps": [],
-      "referring_urls": [],
-      "inspected_at": "2026-11-29T19:14:18.373360+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/16-maratona-de-mtb-cabra-da-peste-2026-11-28/",
-      "verdict": "PASS",
-      "coverage_state": "Enviada e indexada",
-      "indexing_state": "INDEXING_ALLOWED",
-      "page_fetch_state": "SUCCESSFUL",
-      "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-11-18T02:54:17Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/16-maratona-de-mtb-cabra-da-peste-2026-11-28/",
-      "user_canonical": "https://tvduasrodas.com/eventos/16-maratona-de-mtb-cabra-da-peste-2026-11-28/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
-      "referring_urls": [],
-      "inspected_at": "2026-11-29T19:14:24.707733+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/neblina-mc-peruibe-sp-2026-11-28/",
-      "verdict": "PASS",
-      "coverage_state": "Enviada e indexada",
-      "indexing_state": "INDEXING_ALLOWED",
-      "page_fetch_state": "SUCCESSFUL",
-      "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-10-30T02:33:14Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/neblina-mc-peruibe-sp-2026-11-28/",
-      "user_canonical": "https://tvduasrodas.com/eventos/neblina-mc-peruibe-sp-2026-11-28/",
-      "sitemaps": [],
-      "referring_urls": [],
-      "inspected_at": "2026-11-29T19:14:31.032999+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/circuito-do-estreito-2026-11-29/",
-      "verdict": "NEUTRAL",
-      "coverage_state": "O Google não reconhece o URL",
-      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
-      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "last_crawl_time": null,
-      "google_canonical": "",
-      "user_canonical": "",
-      "sitemaps": [],
-      "referring_urls": [],
-      "inspected_at": "2026-11-29T19:14:37.357864+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/circuito-do-estreito-xco-2026-11-29/",
-      "verdict": "PASS",
-      "coverage_state": "Enviada e indexada",
-      "indexing_state": "INDEXING_ALLOWED",
-      "page_fetch_state": "SUCCESSFUL",
-      "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-08-24T08:50:16Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/circuito-do-estreito-xco-2026-11-29/",
-      "user_canonical": "https://tvduasrodas.com/eventos/circuito-do-estreito-xco-2026-11-29/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
-      "referring_urls": [
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
-      "inspected_at": "2026-11-29T19:14:43.664283+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/copa-recife-de-bmx-2026-11-29/",
-      "verdict": "PASS",
-      "coverage_state": "Enviada e indexada",
-      "indexing_state": "INDEXING_ALLOWED",
-      "page_fetch_state": "SUCCESSFUL",
-      "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-09-25T13:20:29Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/copa-recife-de-bmx-2026-11-29/",
-      "user_canonical": "https://tvduasrodas.com/eventos/copa-recife-de-bmx-2026-11-29/",
-      "sitemaps": [],
-      "referring_urls": [],
-      "inspected_at": "2026-11-29T19:14:49.976054+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/copa-recife-de-bmx-2026-2026-11-29/",
-      "verdict": "PASS",
-      "coverage_state": "Enviada e indexada",
-      "indexing_state": "INDEXING_ALLOWED",
-      "page_fetch_state": "SUCCESSFUL",
-      "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-09-27T09:54:29Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/copa-recife-de-bmx-2026-2026-11-29/",
-      "user_canonical": "https://tvduasrodas.com/eventos/copa-recife-de-bmx-2026-2026-11-29/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
-      "referring_urls": [
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
-      "inspected_at": "2026-11-29T19:14:56.330694+00:00"
+      "inspected_at": "2026-12-01T00:05:07.511476+00:00"
     }
   ]
 }
