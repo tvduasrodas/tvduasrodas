@@ -1,12 +1,12 @@
 {
   "property": "sc-domain:tvduasrodas.com",
-  "generated_at": "2026-12-04T19:43:29.639672+00:00",
+  "generated_at": "2026-12-05T19:15:33.719351+00:00",
   "scope": "Matérias no Google News sitemap das últimas 48 horas e eventos em andamento ou futuros priorizados por data",
   "sitemaps": [
     {
       "url": "https://tvduasrodas.com/event-sitemap.xml",
-      "last_submitted": "2026-12-04T19:42:39.131Z",
-      "last_downloaded": "2026-12-04T19:42:39.702Z",
+      "last_submitted": "2026-12-05T19:14:43.700Z",
+      "last_downloaded": "2026-12-05T19:14:44.646Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -27,8 +27,8 @@
     },
     {
       "url": "https://tvduasrodas.com/news-sitemap.xml",
-      "last_submitted": "2026-12-04T19:42:38.946Z",
-      "last_downloaded": "2026-12-04T19:42:40.044Z",
+      "last_submitted": "2026-12-05T19:14:43.602Z",
+      "last_downloaded": "2026-12-05T19:14:45.413Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -44,8 +44,8 @@
     },
     {
       "url": "https://tvduasrodas.com/sitemap.xml",
-      "last_submitted": "2026-12-04T19:42:38.524Z",
-      "last_downloaded": "2026-12-04T19:42:39.430Z",
+      "last_submitted": "2026-12-05T19:14:43.365Z",
+      "last_downloaded": "2026-12-05T19:14:44.420Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -92,7 +92,7 @@
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [],
-      "inspected_at": "2026-12-04T19:42:45.569545+00:00"
+      "inspected_at": "2026-12-05T19:14:50.039728+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/salvador-moto-salvador-ba-2026-12-03/",
@@ -109,7 +109,7 @@
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [],
-      "inspected_at": "2026-12-04T19:42:51.802481+00:00"
+      "inspected_at": "2026-12-05T19:14:56.216643+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/taca-brasil-de-bmx-racing-2026-12-03/",
@@ -121,9 +121,12 @@
       "last_crawl_time": "2026-09-14T23:00:41Z",
       "google_canonical": "https://tvduasrodas.com/eventos/taca-brasil-de-bmx-racing-2026-12-03/",
       "user_canonical": "https://tvduasrodas.com/eventos/taca-brasil-de-bmx-racing-2026-12-03/",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://tvduasrodas.com/event-sitemap.xml",
+        "https://tvduasrodas.com/sitemap.xml"
+      ],
       "referring_urls": [],
-      "inspected_at": "2026-12-04T19:42:58.019298+00:00"
+      "inspected_at": "2026-12-05T19:15:02.385197+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/asas-ao-vento-mc-braganca-paulista-sp-2026-12-04/",
@@ -140,7 +143,7 @@
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [],
-      "inspected_at": "2026-12-04T19:43:04.326452+00:00"
+      "inspected_at": "2026-12-05T19:15:08.582391+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/motofest-divino-mg-2026-12-04/",
@@ -157,7 +160,7 @@
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [],
-      "inspected_at": "2026-12-04T19:43:10.634534+00:00"
+      "inspected_at": "2026-12-05T19:15:14.712535+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/12-up-hill-serra-da-chocadeira-2026-12-05/",
@@ -174,7 +177,7 @@
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [],
-      "inspected_at": "2026-12-04T19:43:16.862387+00:00"
+      "inspected_at": "2026-12-05T19:15:20.862632+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/copa-brasil-de-paraciclismo-de-estrada-2026-12-05/",
@@ -186,12 +189,9 @@
       "last_crawl_time": "2026-09-30T01:29:09Z",
       "google_canonical": "https://tvduasrodas.com/eventos/copa-brasil-de-paraciclismo-de-estrada-2026-12-05/",
       "user_canonical": "https://tvduasrodas.com/eventos/copa-brasil-de-paraciclismo-de-estrada-2026-12-05/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
+      "sitemaps": [],
       "referring_urls": [],
-      "inspected_at": "2026-12-04T19:43:23.166416+00:00"
+      "inspected_at": "2026-12-05T19:15:27.245722+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
@@ -203,11 +203,14 @@
       "last_crawl_time": "2026-08-04T15:58:28Z",
       "google_canonical": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
       "user_canonical": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://tvduasrodas.com/event-sitemap.xml",
+        "https://tvduasrodas.com/sitemap.xml"
+      ],
       "referring_urls": [
         "https://tvduasrodas.com/evento?slug=copa-pedal-de-bmx-racing-2026-12-13"
       ],
-      "inspected_at": "2026-12-04T19:43:29.379209+00:00"
+      "inspected_at": "2026-12-05T19:15:33.397119+00:00"
     }
   ]
 }
