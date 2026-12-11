@@ -1,12 +1,12 @@
 {
   "property": "sc-domain:tvduasrodas.com",
-  "generated_at": "2026-12-10T01:29:23.599378+00:00",
+  "generated_at": "2026-12-11T04:23:31.070264+00:00",
   "scope": "Matérias no Google News sitemap das últimas 48 horas e eventos em andamento ou futuros priorizados por data",
   "sitemaps": [
     {
       "url": "https://tvduasrodas.com/event-sitemap.xml",
-      "last_submitted": "2026-12-10T01:29:10.137Z",
-      "last_downloaded": "2026-12-10T01:29:10.751Z",
+      "last_submitted": "2026-12-11T04:23:17.961Z",
+      "last_downloaded": "2026-12-11T04:23:19.292Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -27,9 +27,9 @@
     },
     {
       "url": "https://tvduasrodas.com/news-sitemap.xml",
-      "last_submitted": "2026-12-10T01:29:09.919Z",
+      "last_submitted": "2026-12-11T04:23:17.906Z",
       "last_downloaded": "2026-12-10T01:29:13.079Z",
-      "pending": false,
+      "pending": true,
       "warnings": 0,
       "errors": 0,
       "discovered": 58,
@@ -44,8 +44,8 @@
     },
     {
       "url": "https://tvduasrodas.com/sitemap.xml",
-      "last_submitted": "2026-12-10T01:29:09.819Z",
-      "last_downloaded": "2026-12-10T01:29:11.099Z",
+      "last_submitted": "2026-12-11T04:23:17.836Z",
+      "last_downloaded": "2026-12-11T04:23:18.544Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -92,7 +92,7 @@
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [],
-      "inspected_at": "2026-12-10T01:29:16.864165+00:00"
+      "inspected_at": "2026-12-11T04:23:24.682486+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
@@ -111,7 +111,7 @@
       "referring_urls": [
         "https://tvduasrodas.com/evento?slug=copa-pedal-de-bmx-racing-2026-12-13"
       ],
-      "inspected_at": "2026-12-10T01:29:23.124340+00:00"
+      "inspected_at": "2026-12-11T04:23:30.792756+00:00"
     }
   ]
 }
