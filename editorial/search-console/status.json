@@ -1,12 +1,12 @@
 {
   "property": "sc-domain:tvduasrodas.com",
-  "generated_at": "2026-12-11T04:23:31.070264+00:00",
+  "generated_at": "2026-12-12T04:11:03.996653+00:00",
   "scope": "Matérias no Google News sitemap das últimas 48 horas e eventos em andamento ou futuros priorizados por data",
   "sitemaps": [
     {
       "url": "https://tvduasrodas.com/event-sitemap.xml",
-      "last_submitted": "2026-12-11T04:23:17.961Z",
-      "last_downloaded": "2026-12-11T04:23:19.292Z",
+      "last_submitted": "2026-12-12T04:10:50.755Z",
+      "last_downloaded": "2026-12-12T04:10:52.163Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -27,9 +27,9 @@
     },
     {
       "url": "https://tvduasrodas.com/news-sitemap.xml",
-      "last_submitted": "2026-12-11T04:23:17.906Z",
-      "last_downloaded": "2026-12-10T01:29:13.079Z",
-      "pending": true,
+      "last_submitted": "2026-12-12T04:10:50.688Z",
+      "last_downloaded": "2026-12-12T04:10:51.335Z",
+      "pending": false,
       "warnings": 0,
       "errors": 0,
       "discovered": 58,
@@ -44,8 +44,8 @@
     },
     {
       "url": "https://tvduasrodas.com/sitemap.xml",
-      "last_submitted": "2026-12-11T04:23:17.836Z",
-      "last_downloaded": "2026-12-11T04:23:18.544Z",
+      "last_submitted": "2026-12-12T04:10:50.611Z",
+      "last_downloaded": "2026-12-12T04:10:52.033Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -87,12 +87,9 @@
       "last_crawl_time": "2026-08-02T21:05:25Z",
       "google_canonical": "https://tvduasrodas.com/competicoes/campeonato-amapaense-de-ciclismo-2026-macapa-ap-2026-08-01/",
       "user_canonical": "https://tvduasrodas.com/competicoes/campeonato-amapaense-de-ciclismo-2026-macapa-ap-2026-08-01/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
+      "sitemaps": [],
       "referring_urls": [],
-      "inspected_at": "2026-12-11T04:23:24.682486+00:00"
+      "inspected_at": "2026-12-12T04:10:57.422364+00:00"
     },
     {
       "url": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
@@ -111,7 +108,7 @@
       "referring_urls": [
         "https://tvduasrodas.com/evento?slug=copa-pedal-de-bmx-racing-2026-12-13"
       ],
-      "inspected_at": "2026-12-11T04:23:30.792756+00:00"
+      "inspected_at": "2026-12-12T04:11:03.788799+00:00"
     }
   ]
 }
