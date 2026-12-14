@@ -1,12 +1,12 @@
 {
   "property": "sc-domain:tvduasrodas.com",
-  "generated_at": "2026-12-13T02:51:44.783189+00:00",
+  "generated_at": "2026-12-14T02:28:20.199628+00:00",
   "scope": "Matérias no Google News sitemap das últimas 48 horas e eventos em andamento ou futuros priorizados por data",
   "sitemaps": [
     {
       "url": "https://tvduasrodas.com/event-sitemap.xml",
-      "last_submitted": "2026-12-13T02:51:31.693Z",
-      "last_downloaded": "2026-12-13T02:51:33.364Z",
+      "last_submitted": "2026-12-14T02:28:13.467Z",
+      "last_downloaded": "2026-12-14T02:28:13.880Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -27,8 +27,8 @@
     },
     {
       "url": "https://tvduasrodas.com/news-sitemap.xml",
-      "last_submitted": "2026-12-13T02:51:31.605Z",
-      "last_downloaded": "2026-12-13T02:51:33.738Z",
+      "last_submitted": "2026-12-14T02:28:13.355Z",
+      "last_downloaded": "2026-12-14T02:28:14.280Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -44,8 +44,8 @@
     },
     {
       "url": "https://tvduasrodas.com/sitemap.xml",
-      "last_submitted": "2026-12-13T02:51:31.513Z",
-      "last_downloaded": "2026-12-13T02:51:34.139Z",
+      "last_submitted": "2026-12-14T02:28:13.254Z",
+      "last_downloaded": "2026-12-14T02:28:15.566Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -71,10 +71,10 @@
     }
   ],
   "summary": {
-    "inspected": 2,
+    "inspected": 1,
     "indexed": 0,
     "not_indexed": 0,
-    "processing_or_unknown": 2
+    "processing_or_unknown": 1
   },
   "urls": [
     {
@@ -92,26 +92,7 @@
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [],
-      "inspected_at": "2026-12-13T02:51:38.195779+00:00"
-    },
-    {
-      "url": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
-      "verdict": "NEUTRAL",
-      "coverage_state": "Rastreada, mas não indexada no momento",
-      "indexing_state": "INDEXING_ALLOWED",
-      "page_fetch_state": "SUCCESSFUL",
-      "robots_txt_state": "ALLOWED",
-      "last_crawl_time": "2026-08-04T15:58:28Z",
-      "google_canonical": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
-      "user_canonical": "https://tvduasrodas.com/eventos/copa-pedal-de-bmx-racing-2026-12-13/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
-      "referring_urls": [
-        "https://tvduasrodas.com/evento?slug=copa-pedal-de-bmx-racing-2026-12-13"
-      ],
-      "inspected_at": "2026-12-13T02:51:44.561260+00:00"
+      "inspected_at": "2026-12-14T02:28:19.994008+00:00"
     }
   ]
 }
