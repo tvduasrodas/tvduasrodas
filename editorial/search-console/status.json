@@ -1,13 +1,13 @@
 {
   "property": "sc-domain:tvduasrodas.com",
-  "generated_at": "2026-12-14T02:28:20.199628+00:00",
+  "generated_at": "2026-12-15T08:38:28.362513+00:00",
   "scope": "Matérias no Google News sitemap das últimas 48 horas e eventos em andamento ou futuros priorizados por data",
   "sitemaps": [
     {
       "url": "https://tvduasrodas.com/event-sitemap.xml",
-      "last_submitted": "2026-12-14T02:28:13.467Z",
+      "last_submitted": "2026-12-15T08:38:21.561Z",
       "last_downloaded": "2026-12-14T02:28:13.880Z",
-      "pending": false,
+      "pending": true,
       "warnings": 0,
       "errors": 0,
       "discovered": 1290,
@@ -27,8 +27,8 @@
     },
     {
       "url": "https://tvduasrodas.com/news-sitemap.xml",
-      "last_submitted": "2026-12-14T02:28:13.355Z",
-      "last_downloaded": "2026-12-14T02:28:14.280Z",
+      "last_submitted": "2026-12-15T08:38:21.455Z",
+      "last_downloaded": "2026-12-15T08:38:22.397Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -44,8 +44,8 @@
     },
     {
       "url": "https://tvduasrodas.com/sitemap.xml",
-      "last_submitted": "2026-12-14T02:28:13.254Z",
-      "last_downloaded": "2026-12-14T02:28:15.566Z",
+      "last_submitted": "2026-12-15T08:38:21.347Z",
+      "last_downloaded": "2026-12-15T08:38:23.039Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -92,7 +92,7 @@
         "https://tvduasrodas.com/sitemap.xml"
       ],
       "referring_urls": [],
-      "inspected_at": "2026-12-14T02:28:19.994008+00:00"
+      "inspected_at": "2026-12-15T08:38:28.093445+00:00"
     }
   ]
 }
