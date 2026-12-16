@@ -1,12 +1,12 @@
 {
   "property": "sc-domain:tvduasrodas.com",
-  "generated_at": "2026-12-16T05:01:19.865110+00:00",
+  "generated_at": "2026-12-16T20:16:23.560191+00:00",
   "scope": "Matérias no Google News sitemap das últimas 48 horas e eventos em andamento ou futuros priorizados por data",
   "sitemaps": [
     {
       "url": "https://tvduasrodas.com/event-sitemap.xml",
-      "last_submitted": "2026-12-16T05:01:13.181Z",
-      "last_downloaded": "2026-12-16T05:01:13.591Z",
+      "last_submitted": "2026-12-16T20:16:16.742Z",
+      "last_downloaded": "2026-12-16T20:16:17.339Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -27,8 +27,8 @@
     },
     {
       "url": "https://tvduasrodas.com/news-sitemap.xml",
-      "last_submitted": "2026-12-16T05:01:13.007Z",
-      "last_downloaded": "2026-12-16T05:01:14.309Z",
+      "last_submitted": "2026-12-16T20:16:16.672Z",
+      "last_downloaded": "2026-12-16T20:16:18.311Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -44,9 +44,9 @@
     },
     {
       "url": "https://tvduasrodas.com/sitemap.xml",
-      "last_submitted": "2026-12-16T05:01:12.861Z",
-      "last_downloaded": "2026-12-15T08:38:23.039Z",
-      "pending": true,
+      "last_submitted": "2026-12-16T20:16:16.529Z",
+      "last_downloaded": "2026-12-16T20:16:18.431Z",
+      "pending": false,
       "warnings": 0,
       "errors": 0,
       "discovered": 1987,
@@ -87,12 +87,9 @@
       "last_crawl_time": "2026-08-02T21:05:25Z",
       "google_canonical": "https://tvduasrodas.com/competicoes/campeonato-amapaense-de-ciclismo-2026-macapa-ap-2026-08-01/",
       "user_canonical": "https://tvduasrodas.com/competicoes/campeonato-amapaense-de-ciclismo-2026-macapa-ap-2026-08-01/",
-      "sitemaps": [
-        "https://tvduasrodas.com/event-sitemap.xml",
-        "https://tvduasrodas.com/sitemap.xml"
-      ],
+      "sitemaps": [],
       "referring_urls": [],
-      "inspected_at": "2026-12-16T05:01:19.562070+00:00"
+      "inspected_at": "2026-12-16T20:16:23.303493+00:00"
     }
   ]
 }
