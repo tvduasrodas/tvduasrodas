@@ -1,12 +1,12 @@
 {
   "property": "sc-domain:tvduasrodas.com",
-  "generated_at": "2026-12-24T17:43:12.532733+00:00",
+  "generated_at": "2026-12-25T17:44:00.663403+00:00",
   "scope": "Matérias no Google News sitemap das últimas 48 horas e eventos em andamento ou futuros priorizados por data",
   "sitemaps": [
     {
       "url": "https://tvduasrodas.com/event-sitemap.xml",
-      "last_submitted": "2026-12-24T17:43:05.779Z",
-      "last_downloaded": "2026-12-24T17:43:06.235Z",
+      "last_submitted": "2026-12-25T17:43:53.730Z",
+      "last_downloaded": "2026-12-25T17:43:59.252Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -27,8 +27,8 @@
     },
     {
       "url": "https://tvduasrodas.com/news-sitemap.xml",
-      "last_submitted": "2026-12-24T17:43:05.696Z",
-      "last_downloaded": "2026-12-24T17:43:07.068Z",
+      "last_submitted": "2026-12-25T17:43:53.619Z",
+      "last_downloaded": "2026-12-25T17:43:54.577Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -44,8 +44,8 @@
     },
     {
       "url": "https://tvduasrodas.com/sitemap.xml",
-      "last_submitted": "2026-12-24T17:43:05.613Z",
-      "last_downloaded": "2026-12-24T17:43:07.204Z",
+      "last_submitted": "2026-12-25T17:43:53.524Z",
+      "last_downloaded": "2026-12-25T17:43:55.020Z",
       "pending": false,
       "warnings": 0,
       "errors": 0,
@@ -87,9 +87,12 @@
       "last_crawl_time": "2026-08-02T21:05:25Z",
       "google_canonical": "https://tvduasrodas.com/competicoes/campeonato-amapaense-de-ciclismo-2026-macapa-ap-2026-08-01/",
       "user_canonical": "https://tvduasrodas.com/competicoes/campeonato-amapaense-de-ciclismo-2026-macapa-ap-2026-08-01/",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://tvduasrodas.com/event-sitemap.xml",
+        "https://tvduasrodas.com/sitemap.xml"
+      ],
       "referring_urls": [],
-      "inspected_at": "2026-12-24T17:43:12.327620+00:00"
+      "inspected_at": "2026-12-25T17:44:00.280899+00:00"
     }
   ]
 }
